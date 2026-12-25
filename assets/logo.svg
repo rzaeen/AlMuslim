@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64">
+  <rect width="240" height="64" rx="18" fill="#0f4c3f"/>
+  <g transform="translate(12 12)">
+    <rect x="0" y="0" width="40" height="40" rx="12" fill="#ffffff" opacity=".08"/>
+    <path d="M20 5l4.4 8.8 9.6 1.5-6.8 6.5 1.6 9.4L20 27.2l-8.8 4.5 1.6-9.4L6 15.8l9.6-1.5L20 5z" stroke="#e8c98f" stroke-width="1.8" fill="none" stroke-linejoin="round"/>
+    <path d="M20 15c-4 0-7 2.7-7 6 0 3.4 3 6 7 6 2 0 3.9-.7 5.2-1.8-5-.2-8-2.5-8-5.7 0-1.7 1-3.3 2.8-4.5z" fill="#f7f3ea"/>
+  </g>
+  <text x="68" y="30" font-family="Amiri, serif" font-size="24" font-weight="700" fill="#f7f3ea">المسلم</text>
+  <text x="68" y="47" font-family="sans-serif" font-size="10" fill="#d7c6a5">مكتبة إسلامية رقمية</text>
+</svg>

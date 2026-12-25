@@ -1,0 +1,14 @@
+# ملفات مؤقتة
+__pycache__/
+*.pyc
+*.part
+.DS_Store
+Thumbs.db
+
+# النسخ الخام للترجمات (تُجلب عبر tools/fetch_assets.py)
+data/translations_raw/
+
+# ملفات التطوير المحلية
+_tmp/
+.venv/
+node_modules/

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f4c3f">
+  <title>المسلم — مكتبة إسلامية رقمية</title>
+  <meta name="description" content="مكتبة المسلم: القرآن الكريم كاملًا بالرسم العثماني مع ترجمات، وموسوعة حديثية، ومكتبة كتب إسلامية نادرة ومخطوطات محفوظة، بتصميم عربي مريح للعين.">
+  <meta property="og:title" content="المسلم — مكتبة إسلامية رقمية">
+  <meta property="og:description" content="قرآن كامل، 3574 حديثًا، وكتب ومخطوطات نادرة في موقع عربي واحد.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/amiri-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">تجاوز إلى المحتوى</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="المسلم — الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none">
+            <rect x="3" y="3" width="42" height="42" rx="13" fill="currentColor" opacity=".1"/>
+            <path d="M24 8l4.2 8.4L37 18.2l-6.5 6.3 1.5 9L24 29.2 16 33.5l1.5-9L11 18.2l8.8-1.8L24 8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+            <path d="M24 19.5c-3.8 0-6.8 2.5-6.8 5.8 0 3.2 3 5.7 6.8 5.7 2 0 3.7-.6 5-1.7-4.8-.2-7.7-2.4-7.7-5.5 0-1.6.9-3.1 2.7-4.3z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>المسلم</strong>
+          <small>مكتبة إسلامية رقمية</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="التنقل الرئيسي">
+        <a href="#/" data-nav="home">الرئيسية</a>
+        <a href="#/quran" data-nav="quran">القرآن الكريم</a>
+        <a href="#/hadith" data-nav="hadith">الحديث</a>
+        <a href="#/library" data-nav="library">المكتبة</a>
+        <a href="#/khutbah" data-nav="khutbah">خطب الجمعة</a>
+        <a href="#/sources" data-nav="sources">المصادر والتراخيص</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="تبديل المظهر الليلي" title="المظهر الليلي">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app" class="app-shell" tabindex="-1">
+    <section class="view-loading">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>جارٍ فتح المكتبة…</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>المسلم</strong>
+        <p>مكتبة إسلامية رقمية تجمع القرآن والحديث والكتب النادرة في تجربة عربية هادئة، تعمل دون إنترنت.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#/quran">القرآن الكريم</a>
+        <a href="#/hadith">الموسوعة الحديثية</a>
+        <a href="#/library">مكتبة الكتب</a>
+        <a href="#/khutbah">خطب الجمعة</a>
+        <a href="#/sources">المصادر والتراخيص</a>
+      </div>
+      <p class="footer-note">المحتوى العلمي من مصادره المذكورة مع الإسناد، ونسأل الله أن ينفع به. <span id="footerYear"></span></p>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="العودة إلى الأعلى" title="العودة إلى الأعلى">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <div class="modal-root" id="modalRoot" hidden>
+    <div class="modal-backdrop" data-close="1"></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h2 id="modalTitle" class="modal-title"></h2>
+        <button class="icon-btn modal-close" type="button" aria-label="إغلاق" data-close="1">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>
